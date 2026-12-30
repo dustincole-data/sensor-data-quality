@@ -1,20 +1,7 @@
 {
-  "generated_at": "2026-12-29T14:58:52.969295+00:00",
+  "generated_at": "2026-12-30T14:17:25.210609+00:00",
   "retention_days": 90,
   "history": [
-    {
-      "date": "2026-09-30",
-      "failure_rate_pct": 37.4,
-      "sensors_scored": 3721,
-      "panel": "US PM2.5 sensors redistributed by OpenAQ",
-      "provider_medians": {
-        "AirGradient": 93.9,
-        "AirNow": 92.9,
-        "Clarity": 90.9,
-        "Love My Air Denver": 73.0,
-        "Nexus-weather": 80.1
-      }
-    },
     {
       "date": "2026-10-01",
       "failure_rate_pct": 37.2,
@@ -1105,6 +1092,18 @@
         "AirNow": 94.5,
         "Clarity": 89.2,
         "Nexus-weather": 96.3
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "failure_rate_pct": 36.0,
+      "sensors_scored": 3603,
+      "panel": "US PM2.5 sensors redistributed by OpenAQ",
+      "provider_medians": {
+        "AirGradient": 95.3,
+        "AirNow": 93.6,
+        "Clarity": 88.3,
+        "Nexus-weather": 75.0
       }
     }
   ]
